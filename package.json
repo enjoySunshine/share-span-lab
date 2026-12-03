@@ -1,0 +1,21 @@
+{
+  "name": "share-span-lab",
+  "version": "1.0.0",
+  "description": "Find where two lamp cables lie on each other",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/bbox": "7.5.1",
+    "@turf/boolean-point-on-line": "7.5.1",
+    "@turf/geojson-rbush": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1",
+    "@turf/line-segment": "7.5.1",
+    "@turf/meta": "7.5.1",
+    "@turf/nearest-point-on-line": "7.5.1",
+    "fast-deep-equal": "3.1.3"
+  }
+}
